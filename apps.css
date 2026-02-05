@@ -152,6 +152,21 @@ body {
 
 .app-links {
 	margin-top: 15px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 16px;
+}
+
+.privacy-link {
+	color: #007aff;
+	text-decoration: none;
+	font-size: 15px;
+	font-weight: 500;
+}
+
+.privacy-link:hover {
+	text-decoration: underline;
 }
 
 .app-store-button {
